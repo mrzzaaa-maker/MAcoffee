@@ -143,7 +143,7 @@
     .animate-fade-in-up { animation: fadeInUp .6s ease-out both; }
     .animate-fade-in    { animation: fadeIn .4s ease-out both; }
 
-    /* ─── FADE-UP SCROLL REVEAL ─── */
+    
     .fade-up {
       opacity: 0;
       transform: translateY(32px);
@@ -155,7 +155,7 @@
     .fade-up.delay-3 { transition-delay: 0.3s; }
     .fade-up.delay-4 { transition-delay: 0.4s; }
 
-    /* ─── MARQUEE ─── */
+    
     .marquee-wrap {
       background: var(--brown-dark);
       padding: 0.95rem 0;
@@ -177,7 +177,7 @@
     }
     .marquee-dot { color: var(--caramel); margin: 0 0.4rem; }
 
-    /* ─── HERO COFFEE SVG ─── */
+    
     .hero-coffee-svg {
       position: absolute;
       right: -30px;
@@ -191,7 +191,7 @@
       .hero-coffee-svg { width: 160px; right: -10px; bottom: 30px; }
     }
 
-    /* ─── MENU CARD ─── */
+    
     .menu-card::before {
       content: '';
       position: absolute;
@@ -206,23 +206,23 @@
     }
     .menu-card:hover::before { transform: scaleX(1); }
 
-    /* ─── FEATURE CARD ICON GLOW ─── */
+    
     .feature-card:hover .feature-icon {
       animation: pulseGlow 1.5s ease-in-out infinite;
       background: rgba(212,115,28,0.35);
     }
 
-    /* ─── ABOUT SECTION SLIDE ─── */
+    
     .about-slide-left  { opacity: 0; transform: translateX(-40px); transition: opacity .7s ease, transform .7s ease; }
     .about-slide-right { opacity: 0; transform: translateX(40px);  transition: opacity .7s ease, transform .7s ease; }
     .about-slide-left.visible,
     .about-slide-right.visible { opacity: 1; transform: translateX(0); }
 
-    /* ─── SECTION ENTRANCE ─── */
+    
     .section-reveal { opacity: 0; transform: translateY(20px); transition: opacity .6s ease, transform .6s ease; }
     .section-reveal.visible { opacity: 1; transform: translateY(0); }
 
-    /* ─── NAV LINK UNDERLINE ─── */
+    
     .nav-links a {
       position: relative;
     }
@@ -236,7 +236,7 @@
     }
     .nav-links a:hover::after { width: 100%; }
 
-    /* ─── STAT COUNTER HIGHLIGHT ─── */
+    
     .stat-value { transition: color 0.3s ease, transform 0.3s ease; }
     .stat-value.counted { color: var(--caramel); transform: scale(1.05); }
 
@@ -1174,7 +1174,7 @@
     <button class="scroll-down" onclick="scrollToSection('menu')" aria-label="Scroll down">&#8595;</button>
   </section>
 
-  <!-- ─── MARQUEE ─── -->
+  
   <div class="marquee-wrap">
     <div class="marquee-track">
       <span class="marquee-item">Specialty Coffee <span class="marquee-dot">✦</span></span>
